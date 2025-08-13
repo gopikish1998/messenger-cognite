@@ -1,0 +1,53 @@
+:root {
+    /* Light theme variables */
+    --bg-primary-light: #ffffff;
+    --bg-secondary-light: #f0f2f5;
+    --text-primary-light: #050505;
+    --text-secondary-light: #65676b;
+    --border-color-light: #e4e6eb;
+    --accent-color-light: #0084ff;
+    --message-sent-bg-light: #0084ff;
+    --message-received-bg-light: #e4e6eb;
+    --message-sent-text-light: #ffffff;
+    --message-received-text-light: #050505;
+
+    /* Dark theme variables */
+    --bg-primary-dark: #242526;
+    --bg-secondary-dark: #18191a;
+    --text-primary-dark: #e4e6eb;
+    --text-secondary-dark: #b0b3b8;
+    --border-color-dark: #3e4042;
+    --accent-color-dark: #2d88ff;
+    --message-sent-bg-dark: #2d88ff;
+    --message-received-bg-dark: #3e4042;
+    --message-sent-text-dark: #ffffff;
+    --message-received-text-dark: #e4e6eb;
+}
+
+/* Light theme */
+:root.light {
+    --bg-primary: var(--bg-primary-light);
+    --bg-secondary: var(--bg-secondary-light);
+    --text-primary: var(--text-primary-light);
+    --text-secondary: var(--text-secondary-light);
+    --border-color: var(--border-color-light);
+    --accent-color: var(--accent-color-light);
+    --message-sent-bg: var(--message-sent-bg-light);
+    --message-received-bg: var(--message-received-bg-light);
+    --message-sent-text: var(--message-sent-text-light);
+    --message-received-text: var(--message-received-text-light);
+}
+
+/* Dark theme */
+:root.dark {
+    --bg-primary: var(--bg-primary-dark);
+    --bg-secondary: var(--bg-secondary-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --border-color: var(--border-color-dark);
+    --accent-color: var(--accent-color-dark);
+    --message-sent-bg: var(--message-sent-bg-dark);
+    --message-received-bg: var(--message-received-bg-dark);
+    --message-sent-text: var(--message-sent-text-dark);
+    --message-received-text: var(--message-received-text-dark);
+}
